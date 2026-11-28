@@ -5,6 +5,20 @@ All notable changes to the "Catppuccin Dark Pro" extension will be documented in
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-11-28
+
+### Added
+
+- 🎨 **Catppuccin Frappé Dark Pro Flavor**: Added a full Catppuccin Frappé variant (`themes/catppuccin-frappe-dark-pro-color-theme.json`) with complete 1:1 mapping across all 265 UI & terminal colors, 97 TextMate token rule groups, and 19 semantic token rules
+- 💬 **Readable Frappé Comments**: Tuned code comments in the Frappé flavor to Frappé Overlay1 (`#838ba7`, italic) for balanced readability against `#303446`
+- 🎭 **Dual-Flavor Coexistence**: Bundled both **Catppuccin Frappé Dark Pro** and **Catppuccin Mocha Dark Pro** in one extension
+
+### Changed
+
+- 📁 Renamed theme files to `themes/catppuccin-frappe-dark-pro-color-theme.json` and `themes/catppuccin-mocha-dark-pro-color-theme.json`
+- 👤 Updated extension metadata (`displayName`, `publisher: "hizam"`, `author: "hizam"`, repository links to `bulucky/Catppuccin-Dark-Pro`) and refreshed `README.md` with dual-flavor palettes and upstream attribution
+- 📦 Added project-level `@vscode/vsce` in `devDependencies`, `.gitignore`, and excluded `package-lock.json` in `.vscodeignore`
+
 ## [1.1.0] - 2025-06-20
 
 ### Added
