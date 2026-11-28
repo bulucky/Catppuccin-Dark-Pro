@@ -1,8 +1,8 @@
 {
     "name": "one-catppuccin-dark-pro",
-    "displayName": "Catppuccin Dark Pro (Mocha & Frappé)",
+    "displayName": "one-catppuccin-dark-pro",
     "description": "🎨 A hybrid theme combining Catppuccin's UI (Mocha & Frappé) with One Dark Pro's syntax highlighting. Features 15+ languages, enhanced C/C++ highlighting, semantic highlighting, and ultra-flat design.",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "publisher": "hizam",
     "engines": {
         "vscode": "^1.74.0"
