@@ -6,8 +6,8 @@
 
 **The Hybrid VS Code Theme — Now with Both Catppuccin Frappé & Mocha Flavors**
 
-[![Version](https://img.shields.io/badge/version-1.2.0-737994?style=for-the-badge&logo=visual-studio-code&logoColor=8caaee)](https://marketplace.visualstudio.com/items?itemName=hizam.catppuccin-dark-pro)
-[![Downloads](https://img.shields.io/visual-studio-marketplace/d/hizam.catppuccin-dark-pro?style=for-the-badge&logo=visual-studio-code&logoColor=white&color=81c8be)](https://marketplace.visualstudio.com/items?itemName=hizam.catppuccin-dark-pro)
+[![Version](https://img.shields.io/badge/version-1.2.0-737994?style=for-the-badge&logo=visual-studio-code&logoColor=8caaee)](https://marketplace.visualstudio.com/items?itemName=hizam.one-catppuccin-dark-pro)
+[![Downloads](https://img.shields.io/visual-studio-marketplace/d/hizam.one-catppuccin-dark-pro?style=for-the-badge&logo=visual-studio-code&logoColor=white&color=81c8be)](https://marketplace.visualstudio.com/items?itemName=hizam.one-catppuccin-dark-pro)
 [![License](https://img.shields.io/badge/license-MIT-a6d189?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![VS Code](https://img.shields.io/badge/VS%20Code-1.74.0+-8caaee?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
 
@@ -236,14 +236,14 @@ This extension maps every UI color, TextMate token, semantic token, and terminal
 
 ```bash
 # Quick install via VS Code CLI
-code --install-extension hizam.catppuccin-dark-pro
+code --install-extension hizam.one-catppuccin-dark-pro
 ```
 
 **Or via GUI:**
 
 1. Open VS Code
 2. Open Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-3. Search for **"Catppuccin Dark Pro (Mocha & Frappé)"** (`hizam.catppuccin-dark-pro`)
+3. Search for **"Catppuccin Dark Pro (Mocha & Frappé)"** (`hizam.one-catppuccin-dark-pro`)
 4. Click **Install**
 5. Open Command Palette (`Ctrl+K Ctrl+T` or `Ctrl+Shift+P` → **Preferences: Color Theme**)
 6. Select **"Catppuccin Frappé Dark Pro"** or **"Catppuccin Mocha Dark Pro"**
@@ -262,7 +262,7 @@ npm install
 npx vsce package --no-dependencies
 
 # 4. Install the generated .vsix file
-code --install-extension catppuccin-dark-pro-1.2.0.vsix
+code --install-extension one-catppuccin-dark-pro-1.2.0.vsix
 ```
 
 Then restart/reload VS Code and select **"Catppuccin Frappé Dark Pro"** or **"Catppuccin Mocha Dark Pro"** via `Ctrl+K Ctrl+T`.
@@ -379,7 +379,7 @@ This theme is licensed under the [MIT License](LICENSE).
 ## 🎉 **Enjoy Catppuccin Dark Pro (Mocha & Frappé)!**
 
 [![⭐ Star on GitHub](https://img.shields.io/badge/⭐_Star_on_GitHub-303446?style=for-the-badge&logo=github&logoColor=c6d0f5)](https://github.com/bulucky/Catppuccin-Dark-Pro)
-[![💬 Leave a Review](https://img.shields.io/badge/💬_Leave_a_Review-8caaee?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=hizam.catppuccin-dark-pro&ssr=false#review-details)
+[![💬 Leave a Review](https://img.shields.io/badge/💬_Leave_a_Review-8caaee?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=hizam.one-catppuccin-dark-pro&ssr=false#review-details)
 [![🐛 Report Issues](https://img.shields.io/badge/🐛_Report_Issues-e78284?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bulucky/Catppuccin-Dark-Pro/issues)
 
 **Maintained by hizam ([@bulucky](https://github.com/bulucky)) · Forked from [SharifdotG/Catppuccin-Dark-Pro](https://github.com/SharifdotG/Catppuccin-Dark-Pro)**
