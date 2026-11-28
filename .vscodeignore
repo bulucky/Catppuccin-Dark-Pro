@@ -8,6 +8,7 @@ test-files/
 .gitignore
 *.log
 node_modules/
+package-lock.json
 
 # Keep only essential files for the extension
 !README.md

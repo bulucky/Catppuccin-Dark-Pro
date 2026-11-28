@@ -1,14 +1,14 @@
 {
     "name": "catppuccin-dark-pro",
-    "displayName": "Catppuccin Dark Pro",
-    "description": "🎨 The ultimate hybrid theme combining Catppuccin's elegant UI with One Dark Pro's syntax highlighting. Features 15+ languages, enhanced C/C++ highlighting, semantic highlighting, and ultra-flat design.",
-    "version": "1.1.0",
-    "publisher": "SharifdotG",
+    "displayName": "Catppuccin Dark Pro (Mocha & Frappé)",
+    "description": "🎨 A hybrid theme combining Catppuccin's UI (Mocha & Frappé) with One Dark Pro's syntax highlighting. Features 15+ languages, enhanced C/C++ highlighting, semantic highlighting, and ultra-flat design.",
+    "version": "1.2.0",
+    "publisher": "hizam",
     "engines": {
         "vscode": "^1.74.0"
     },
     "galleryBanner": {
-        "color": "#1e1e2e",
+        "color": "#303446",
         "theme": "dark"
     },
     "qna": "marketplace",
@@ -22,6 +22,7 @@
         "hybrid theme",
         "syntax highlighting",
         "mocha",
+        "frappe",
         "pastel",
         "programming",
         "semantic highlighting",
@@ -35,26 +36,35 @@
     "contributes": {
         "themes": [
             {
-                "label": "Catppuccin Dark Pro",
+                "label": "Catppuccin Frappé Dark Pro",
                 "uiTheme": "vs-dark",
-                "path": "./themes/catppuccin-dark-pro-color-theme.json"
+                "path": "./themes/catppuccin-frappe-dark-pro-color-theme.json"
+            },
+            {
+                "label": "Catppuccin Mocha Dark Pro",
+                "uiTheme": "vs-dark",
+                "path": "./themes/catppuccin-mocha-dark-pro-color-theme.json"
             }
-        ]    },
+        ]
+    },
     "icon": "LOGO.png",
     "repository": {
         "type": "git",
-        "url": "https://github.com/SharifdotG/Catppuccin-Dark-Pro"
+        "url": "https://github.com/bulucky/Catppuccin-Dark-Pro"
     },
     "bugs": {
-        "url": "https://github.com/SharifdotG/Catppuccin-Dark-Pro/issues"
+        "url": "https://github.com/bulucky/Catppuccin-Dark-Pro/issues"
     },
-    "homepage": "https://github.com/SharifdotG/Catppuccin-Dark-Pro#readme",
+    "homepage": "https://github.com/bulucky/Catppuccin-Dark-Pro#readme",
     "author": {
-        "name": "Sharif Md. Yousuf"
+        "name": "hizam"
     },
     "license": "MIT",
     "preview": false,
     "extensionKind": [
         "ui"
-    ]
+    ],
+    "devDependencies": {
+        "@vscode/vsce": "^4.1.1"
+    }
 }
