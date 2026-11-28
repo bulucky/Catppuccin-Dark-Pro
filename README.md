@@ -29,7 +29,7 @@
 
 | Theme Name | Base Background | Character | Best For |
 |------------|-----------------|-----------|----------|
-| **Catppuccin Frappé Dark Pro** | `#303446` | Softer medium-dark pastel contrast, lower saturation, `#838ba7` comments | Long coding sessions & reduced eye fatigue |
+| **Catppuccin Frappé Dark Pro** | `#303446` | Softer medium-dark pastel contrast, lower saturation | Long coding sessions & reduced eye fatigue |
 | **Catppuccin Mocha Dark Pro** | `#1e1e2e` | Original deep dark background with richer contrast | High-contrast dark environments |
 
 ## 📸 Screenshots Gallery
